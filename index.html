@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vannilla Plant (Pack of 8) – Pepper Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for search, cart, account, and hamburger menu icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Hidden Checkbox State for Mobile/Tablet Menu Toggle -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle-checkbox">
+
+    <!-- Header & Navigation Bar -->
+    <header class="navbar-container">
+        <div class="header-main">
+            <div class="logo">
+                <a href="#">PEPPER<span class="leaf">🌿</span> <span>HUB</span></a>
+            </div>
+
+            <div class="search-bar">
+                <input type="text" placeholder="Search here...">
+                <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+
+            <div class="header-actions">
+                <!-- Hamburger Menu Toggle Icon (Visible on Tablet & Mobile) -->
+                <label for="menu-toggle" class="menu-toggle-btn" aria-label="Toggle Navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </label>
+                <a href="#" class="action-btn"><i class="fa-regular fa-user"></i></a>
+                <a href="#" class="action-btn"><i class="fa-solid fa-bag-shopping"></i></a>
+            </div>
+        </div>
+
+        <!-- Navigation Links with Dropdowns -->
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li class="dropdown">
+                    <a href="#">Plants <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="#">Black Pepper Plants</a></li>
+                        <li><a href="#">Coffee Plants</a></li>
+                        <li><a href="#">Arecanut Plants</a></li>
+                        <li><a href="#">Fruiting Plants</a></li>
+                        <li><a href="#">Tissue Culture Banana Plants</a></li>
+                        <li><a href="#">Spice Plants</a></li>
+                        <li><a href="#">Timber Trees</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Farm Accessories <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="#">Agriculture Tools</a></li>
+                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#">Organic Fertilizer</a></li>
+                        <li><a href="#">Rubber Plantation</a></li>
+                        <li><a href="#">Beekeeper Accessories</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Terracotta & Handmade <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="#">Bamboo Products</a></li>
+                        <li><a href="#">Terracotta</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Organic Products <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="#">Spices</a></li>
+                        <li><a href="#">Natural Products</a></li>
+                        <li><a href="#">South Indian Snacks</a></li>
+                        <li><a href="#">Millets</a></li>
+                        <li><a href="#">Spice Powders</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Combo <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="#">Black Pepper Combo Pack</a></li>
+                        <li><a href="#">Combo Products</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Seeds <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="#">Veggie Seeds</a></li>
+                        <li><a href="#">Flowering Seeds</a></li>
+                        <li><a href="#">Fruit Seeds</a></li>
+                        <li><a href="#">Microgreen Seeds</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Blog</a></li>
+                <li class="dropdown">
+                    <a href="#">Account <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="#">My account</a></li>
+                        <li><a href="#">Cart</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="page-container">
+        
+        <div class="product-layout">
+            
+            <!-- Left Column: Pure CSS Image Switcher Gallery -->
+            <div class="product-gallery">
+                <div class="main-image-viewport">
+                    <span class="badge-sale">Sale!</span>
+                    <button class="zoom-btn" title="Zoom"><i class="fa-solid fa-magnifying-glass"></i></button>
+
+                    <!-- Hidden Radio Inputs for CSS Gallery State -->
+                    <input type="radio" name="gallery" id="img1" checked>
+                    <input type="radio" name="gallery" id="img2">
+                    <input type="radio" name="gallery" id="img3">
+
+                    <!-- Gallery Display Images -->
+                    <div class="slide slide-1">
+                        <img src="./vannilla-1.jpg" alt="Vannilla Plant Image 1">
+                    </div>
+                    <div class="slide slide-2">
+                        <img src="./vannilla-2.jpg" alt="Vannilla Plant Image 2">
+                    </div>
+                    <div class="slide slide-3">
+                        <img src="./vannilla-3.jpg" alt="Vannilla Plant Image 3">
+                    </div>
+
+                    <!-- Thumbnails overlay positioned relative to state -->
+                    <div class="thumbnails-bar">
+                        <label for="img1" class="thumb-label thumb-1">
+                            <img src="./vannilla-1.jpg" alt="Thumb 1">
+                        </label>
+                        <label for="img2" class="thumb-label thumb-2">
+                            <img src="./vannilla-2.jpg" alt="Thumb 2">
+                        </label>
+                        <label for="img3" class="thumb-label thumb-3">
+                            <img src="./vannilla-3.jpg" alt="Thumb 3">
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Product Details & Purchase Form -->
+            <div class="product-details">
+                <h1 class="product-title">Vannilla Plant (Pack of 8)</h1>
+                
+                <div class="rating-container">
+                    <span class="stars">★★★★★</span>
+                    <span class="review-count">(1Customer Review)</span>
+                </div>
+
+                <div class="price-container">
+                    <span class="old-price">₹1,850.00</span>
+                    <span class="new-price">₹1,799.00</span>
+                </div>
+
+                <ul class="features-list">
+                    <li>Farm Fresh Vanilla Plant</li>
+                    <li>Pack of 8</li>
+                    <li>All India Delivery</li>
+                </ul>
+
+                <div class="cart-action-row">
+                    <div class="quantity-picker">
+                        <button type="button" class="qty-btn">-</button>
+                        <input type="number" value="1" min="1" readonly>
+                        <button type="button" class="qty-btn">+</button>
+                    </div>
+                    <button class="add-to-cart-btn">Add to cart</button>
+                </div>
+
+                <div class="meta-info">
+                    <p><strong>Categories:</strong> <a href="#">Plants</a>, <a href="#">Spice Plants</a></p>
+                    <p><strong>Tags:</strong> <a href="#">spice plant</a>, <a href="#">vanilla</a>, <a href="#">vanilla plant</a></p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Tabs & Description Section -->
+        <section class="product-tabs-section">
+            <div class="tabs-header">
+                <button class="tab-btn active">Description</button>
+                <button class="tab-btn">Reviews (1)</button>
+            </div>
+            
+            <div class="tab-content">
+                <h2>Grow Your Own Vanilla Plant: A Complete Guide</h2>
+                <p>
+                    The vanilla plant (<em>Vanilla planifolia</em>) is a tropical climbing orchid native to Mexico and Central America. 
+                    Known for producing the beloved vanilla bean, this plant is prized by gardeners and gourmet food lovers alike. 
+                    Unlike synthetic vanilla, natural vanilla flavor comes from the cured seed pods of the vanilla orchid.
+                </p>
+                <p>Growing a vanilla plant offers both beauty and utility:</p>
+
+                <ul>
+                    <li><strong>Homegrown vanilla beans</strong> for cooking and baking</li>
+                    <li>A unique and exotic ornamental vine</li>
+                    <li>A rewarding gardening challenge for plant lovers</li>
+                </ul>
+
+                <h2>Ideal Conditions for Growing Vanilla Plants</h2>
+                <p>To grow a healthy vine in its natural tropical habitat:</p>
+
+                <ul>
+                    <li><strong>Temperature:</strong> 20–30°C (68–86°F)</li>
+                    <li><strong>Humidity:</strong> High humidity (80%+ is ideal)</li>
+                    <li><strong>Light:</strong> Bright, indirect sunlight</li>
+                    <li><strong>Soil:</strong> Well-draining, loose soil rich in organic matter</li>
+                    <li><strong>Support:</strong> Provide a trellis or tree for the vine to climb</li>
+                </ul>
+
+                <h2>How to Plant Vanilla</h2>
+                <ol>
+                    <li>Start with a Cutting: Vanilla is typically propagated from cuttings, not seeds.</li>
+                    <li>Prepare the Soil: Use a mix of orchid bark, sphagnum moss, and compost.</li>
+                    <li>Plant the Cutting: Bury the lower nodes in soil and keep the rest above ground.</li>
+                    <li>Keep Moist: Mist regularly to maintain high humidity.</li>
+                    <li>Provide Support: Allow the vine to climb a stake or tree.</li>
+                </ol>
+
+                <img src="./Vanilla-planifolia-seed-capsules-1.jpg" alt="Vanilla Plant" class="banner">
+                
+                <h2>Vanilla Plant Care Tips</h2>
+                <ul>
+                    <li><b>Watering:</b> Water regularly but avoid soggy soil.</li>
+                    <li><b>Humidity:</b> Mist daily or use a humidifier in dry climates.</li>
+                    <li><b>Fertilizing:</b> Use a balanced orchid fertilizer monthly.</li>
+                    <li><b>Pruning:</b> Trim to manage size and encourage branching.</li>
+                </ul>
+
+                <h2>When and How to Harvest Vanilla Beans</h2>
+                <p>
+                    It can take 2–3 years before your vanilla plant flowers.
+                    Once it blooms, hand-pollination is needed (especially outside
+                    of native regions where natural pollinators are absent).
+                    Beans are harvested 8–9 months after pollination and must
+                    be cured through drying and fermenting processes.
+                </p>
+
+                <h2>Common Problems and Solutions</h2>
+                <ul>
+                    <li><b>Yellowing Leaves:</b> May indicate overwatering or poor drainage.</li>
+                    <li><b>No Flowers:</b> Ensure the plant is mature and receiving enough light.</li>
+                    <li><b>Slow Growth:</b> Check temperature and humidity levels.</li>
+                </ul>
+
+                <a href="#" class="more-plants-link">Buy More Spice Plants</a>
+            </div>
+        </section>
+         <div class="tab-content">
+        
+
+        <!-- Related Products Section -->
+        <section class="products-section">
+            <h2>Related Products</h2>
+            <div class="product-grid">
+
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <span class="badge sale">Sale!</span>
+                        <img src="./sarvana.jpg" alt="Sarva Sugandhi Allspice">
+                    </div>
+                    <div class="card-content">
+                        <span class="category">Plants</span>
+                        <h3 class="product-title">Sarva Sugandhi Allspice pac...</h3>
+                        <div class="rating">★★★★★</div>
+                        <div class="price">
+                            <span class="old-price">₹1,300.00</span>
+                            <span class="new-price">₹1,100.00</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <span class="badge sale">Sale!</span>
+                        <img src="./nutmeg.jpg" alt="Nutmeg plant">
+                    </div>
+                    <div class="card-content">
+                        <span class="category">Plants</span>
+                        <h3 class="product-title">Nutmeg plant ( Jathi ) pack ...</h3>
+                        <div class="rating"></div>
+                        <div class="price">
+                            <span class="old-price">₹1,600.00</span>
+                            <span class="new-price">₹1,500.00</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="./cocoa.jpg" alt="Cocoa Fruit Plants">
+                    </div>
+                    <div class="card-content">
+                        <span class="category">New Arrivals</span>
+                        <h3 class="product-title">Cocoa Fruit Plants (Pack of 8)</h3>
+                        <div class="rating">★★★★★</div>
+                        <div class="price">
+                            <span class="new-price">₹1,340.00</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="./cinnamon-karuva.jpg" alt="Cinnamon/Karuva patta">
+                    </div>
+                    <div class="card-content">
+                        <span class="category">New Arrivals</span>
+                        <h3 class="product-title">Cinnamon/Karuva patta pla...</h3>
+                        <div class="rating">★★★★★</div>
+                        <div class="price">
+                            <span class="new-price">₹2,000.00</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <!-- Container 1: Green Features Bar -->
+        <div class="features-container">
+            <div class="wrapper features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+                    </div>
+                    <span class="feature-title">FAST SHIPPING</span>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path></svg>
+                    </div>
+                    <span class="feature-title">BEST QUALITY PRODUCT</span>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"></path><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path></svg>
+                    </div>
+                    <span class="feature-title">POST DELIVERY SUPPORT</span>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.91 8.84 8.56 2.23a1.93 1.93 0 0 0-1.81 0L3.1 4.13a2.12 2.12 0 0 0-.05 3.69l12.22 6.59a2 2 0 0 0 1.83 0l3.76-2a2.12 2.12 0 0 0 .05-3.57z"></path><path d="M12.1 13.91 3.2 9.17a2.1 2.1 0 0 0-1.12 1.86v3.29a2.1 2.1 0 0 0 1.12 1.86l8.9 4.74a2.07 2.07 0 0 0 1.8 0l8.9-4.74a2.1 2.1 0 0 0 1.12-1.86v-3.29a2.1 2.1 0 0 0-1.12-1.86z"></path></svg>
+                    </div>
+                    <span class="feature-title">HUGE SAVINGS</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Container 2: Main Dark Blue Footer -->
+        <div class="footer-container">
+            <div class="wrapper footer-main">
+                <div class="footer-col col-payments">
+                    <h3>We accept all major payments methods</h3>
+                    <p>payments to the website can be made by net banking, credit/debit cards, UPI and wallets</p>
+                    <div class="payment-badges">
+                        <img src="./phone pay.jpg" alt="Payment Gateways">
+                        <img src="./unnamed-1.jpg" alt="Credit Cards">
+                    </div>
+                </div>
+
+                <div class="footer-col col-brand">
+                    <div class="brand-logo">
+                        <h2>PEPPER <span class="leaf">🌿</span> HUB</h2>
+                    </div>
+                    <p>Online Agricultural Store for Black Pepper Plants, Honey, Tools, Organic Products and More</p>
+                </div>
+
+                <div class="footer-col col-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Know More about Us</a></li>
+                        <li><a href="#">Visit Store</a></li>
+                        <li><a href="#">Let's Connect</a></li>
+                        <li><a href="#">Login / Register</a></li>
+                        <li><a href="#">Sell With Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col col-links">
+                    <h4>Site Links</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Shipping Details</a></li>
+                        <li><a href="#">Offers Coupons</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Lower Section: Bottom Copyright Line -->
+            <div class="footer-bottom">
+                <div class="wrapper bottom-flex">
+                    <div class="copyright">
+                        Copyright © 2026 | Plmflora | PepperHub
+                    </div>
+                    <div class="social-links">
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
